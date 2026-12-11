@@ -81,9 +81,12 @@ export const companies: Company[] = [
     description: "A trusted digital marketplace making quality essentials easier to access.",
   },
   {
-    slug: "mansya",
-    name: "Mansya",
+    slug: "manshya",
+    name: "Manshya",
     mark: "M",
+    logo: "/brand/companies/manshya-logo.png",
+    icon: "/brand/companies/manshya-icon.png",
+    website: "https://manshya-production.up.railway.app",
     division: "Financial Systems",
     tagline: "Finance with clarity.",
     description: "Practical financial systems that help businesses move with confidence.",
@@ -493,7 +496,7 @@ export const clusters: Cluster[] = [
     slug: "financial",
     name: "Financial & Insurance",
     text: "Protecting and moving money.",
-    companies: ["surebridge", "mansya", "totoise"],
+    companies: ["surebridge", "manshya", "totoise"],
   },
   {
     slug: "infrastructure",
